@@ -1,39 +1,16 @@
 # Delta Robot Motion Planning Method Comparison
 
-> Experimental Study of Trajectory Planning for Positional Accuracy in Delta Parallel Robot
-> <p align="center">
->   <a href="https://doi.org/10.48550/arXiv.2612.33169">
->     <img src="https://img.shields.io/badge/DOI-10.48550%2FarXiv.2612.33169-1f6feb?style=for-the-badge&logo=arxiv&logoColor=white" alt="DOI" height="44">
->   </a>
-> </p>
+</br>
 
-> Experimental Study on The Pick-and-Place Operation of a 3-DOF Delta Robot
-> <p align="center">
->   <a href="https://doi.org/10.1109/ICEE59167.2023.10334699">
->     <img src="https://img.shields.io/badge/DOI-10.1109%2FICEE59167.2023.10334699-1f6feb?style=for-the-badge&logo=ieee&logoColor=white" alt="DOI" height="44">
->   </a>
-> </p>
+| Paper | DOI / Link |
+|:--|:--:|
+| Experimental Study of Trajectory Planning for Positional Accuracy in Delta Parallel Robot | [10.48550/arXiv.2612.33169](https://doi.org/10.48550/arXiv.2612.33169) |
+| Experimental Study on The Pick-and-Place Operation of a 3-DOF Delta Robot | [10.1109/ICEE59167.2023.10334699](https://doi.org/10.1109/ICEE59167.2023.10334699) |
+| Generating a General Culturing Microorganism Pattern Using a Delta Robot | [10.1109/ICRoM60803.2023.10412424](https://doi.org/10.1109/ICRoM60803.2023.10412424) |
+| Experimental Study on Automated Pipette Filling Using Delta Robot | [10.1016/j.slast.2026.100495](https://doi.org/10.1016/j.slast.2026.100495) |
+| Experimental Study on Autonomous Food Packaging with the Delta Robot | [10.1109/ICEE63041.2024.10667740](https://doi.org/10.1109/ICEE63041.2024.10667740) |
 
-> Generating a General Culturing Microorganism Pattern Using a Delta Robot
-> <p align="center">
->   <a href="https://doi.org/10.1109/ICRoM60803.2023.10412424">
->     <img src="https://img.shields.io/badge/DOI-10.1109%2FICRoM60803.2023.10412424-1f6feb?style=for-the-badge&logo=ieee&logoColor=white" alt="DOI" height="44">
->   </a>
-> </p>
-
-> Experimental Study on Automated Pipette Filling Using Delta Robot
-> <p align="center">
->   <a href="https://doi.org/10.1016/j.slast.2026.100495">
->     <img src="https://img.shields.io/badge/DOI-10.1016%2Fj.slast.2026.100495-1f6feb?style=for-the-badge&logo=elsevier&logoColor=white" alt="DOI" height="44">
->   </a>
-> </p>
-
-> Experimental Study on Autonomous Food Packaging with the Delta Robot
-> <p align="center">
->   <a href="https://doi.org/10.1109/ICEE63041.2024.10667740">
->     <img src="https://img.shields.io/badge/DOI-10.1109%2FICEE63041.2024.10667740-1f6feb?style=for-the-badge&logo=ieee&logoColor=white" alt="DOI" height="44">
->   </a>
-> </p>
+</br>
 
 https://github.com/user-attachments/assets/4cae6e12-086c-4b58-9fd9-a56ed97c3d32
 
@@ -46,13 +23,6 @@ https://github.com/user-attachments/assets/4cae6e12-086c-4b58-9fd9-a56ed97c3d32
 
 Delta robots' parallel kinematic structure and high operation speed makes them ideal for high-speed high-precision tasks such as pick-and-place operations, circuit assembly, 3D printing, packaging, and such. This repository is dedicated to studying some of the basic trajectory generation methods for the Delta robot in order to minimize positional error in high-speed tasks. 
 
-- Pick-and-Place Operations: [LINK](https://ieeexplore.ieee.org/abstract/document/10334699)
-- Automated Pipetting Operation: [LINK](https://ieeexplore.ieee.org/abstract/document/10412424)
-- Food Packaging - Not Published Yet
-- Automated Pipetting Operation: Not Published Yet
-
-### Pros and Cons of Delta Robot
-	
 Delta robot has basically two advantages at the cost of two things (I'm talking about the important ones). 
 
 Advantages: 
