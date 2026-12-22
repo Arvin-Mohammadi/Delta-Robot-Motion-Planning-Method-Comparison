@@ -7,6 +7,34 @@
 >   </a>
 > </p>
 
+> Experimental Study on The Pick-and-Place Operation of a 3-DOF Delta Robot
+> <p align="center">
+>   <a href="https://doi.org/10.1109/ICEE59167.2023.10334699">
+>     <img src="https://img.shields.io/badge/DOI-10.1109%2FICEE59167.2023.10334699-1f6feb?style=for-the-badge&logo=ieee&logoColor=white" alt="DOI" height="44">
+>   </a>
+> </p>
+
+> Generating a General Culturing Microorganism Pattern Using a Delta Robot
+> <p align="center">
+>   <a href="https://doi.org/10.1109/ICRoM60803.2023.10412424">
+>     <img src="https://img.shields.io/badge/DOI-10.1109%2FICRoM60803.2023.10412424-1f6feb?style=for-the-badge&logo=ieee&logoColor=white" alt="DOI" height="44">
+>   </a>
+> </p>
+
+> Experimental Study on Automated Pipette Filling Using Delta Robot
+> <p align="center">
+>   <a href="https://doi.org/10.1016/j.slast.2026.100495">
+>     <img src="https://img.shields.io/badge/DOI-10.1016%2Fj.slast.2026.100495-1f6feb?style=for-the-badge&logo=elsevier&logoColor=white" alt="DOI" height="44">
+>   </a>
+> </p>
+
+> Experimental Study on Autonomous Food Packaging with the Delta Robot
+> <p align="center">
+>   <a href="https://doi.org/10.1109/ICEE63041.2024.10667740">
+>     <img src="https://img.shields.io/badge/DOI-10.1109%2FICEE63041.2024.10667740-1f6feb?style=for-the-badge&logo=ieee&logoColor=white" alt="DOI" height="44">
+>   </a>
+> </p>
+
 https://github.com/user-attachments/assets/4cae6e12-086c-4b58-9fd9-a56ed97c3d32
 
 </br>
@@ -16,11 +44,7 @@ https://github.com/user-attachments/assets/4cae6e12-086c-4b58-9fd9-a56ed97c3d32
 
 <img src="https://github.com/Arvin-Mohammadi/Delta-Robot-Trajectory-Planning-V3/assets/69509720/5d0b34e0-8cbd-4d3d-9884-382a565008ef" align="right" width="320" alt="Delta robot trajectory planning overview">
 
-### What is a Delta Robot and Why is it Important
-
-People who search for this repository already know what the delta robot is and know why it's important. Delta robot parallel kinematic structure and high-speed capabilities make them ideal for precise and speedy tasks, particularly in pick-and-place operations. This repository studies trajectory planning methods for Delta robots, focusing on smooth motion for the end-effector while minimizing deviations.
-
-The applications of Delta robots are virtually endless but mainly they come down to a certain pattern of pick-and-place or 3D printing or tasks that require somewhat similar movements to these two. Here's three applications that I worked on (PLEASE CITE MY 4 PAPERS):
+Delta robots' parallel kinematic structure and high operation speed makes them ideal for high-speed high-precision tasks such as pick-and-place operations, circuit assembly, 3D printing, packaging, and such. This repository is dedicated to studying some of the basic trajectory generation methods for the Delta robot in order to minimize positional error in high-speed tasks. 
 
 - Pick-and-Place Operations: [LINK](https://ieeexplore.ieee.org/abstract/document/10334699)
 - Automated Pipetting Operation: [LINK](https://ieeexplore.ieee.org/abstract/document/10412424)
