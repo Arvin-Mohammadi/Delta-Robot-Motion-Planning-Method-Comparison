@@ -2,13 +2,36 @@
 
 </br>
 
-| Paper | DOI / Link |
-|:--|:--:|
-| Experimental Study of Trajectory Planning for Positional Accuracy in Delta Parallel Robot | [10.48550/arXiv.2612.33169](https://doi.org/10.48550/arXiv.2612.33169) |
-| Experimental Study on The Pick-and-Place Operation of a 3-DOF Delta Robot | [10.1109/ICEE59167.2023.10334699](https://doi.org/10.1109/ICEE59167.2023.10334699) |
-| Generating a General Culturing Microorganism Pattern Using a Delta Robot | [10.1109/ICRoM60803.2023.10412424](https://doi.org/10.1109/ICRoM60803.2023.10412424) |
-| Experimental Study on Automated Pipette Filling Using Delta Robot | [10.1016/j.slast.2026.100495](https://doi.org/10.1016/j.slast.2026.100495) |
-| Experimental Study on Autonomous Food Packaging with the Delta Robot | [10.1109/ICEE63041.2024.10667740](https://doi.org/10.1109/ICEE63041.2024.10667740) |
+<table>
+<thead>
+<tr>
+<th align="left" width="1500">Paper</th>
+<th align="center" width="650">DOI / Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Delta Robot Trajectory Planning Experimental Study for Positional Accuracy</td>
+<td align="center"><a href="https://doi.org/10.48550/arXiv.2612.33169">10.48550/arXiv.2612.33169</a></td>
+</tr>
+<tr>
+<td align="left">Experimental Study on The Pick-and-Place Operation of a 3-DOF Delta Robot</td>
+<td align="center"><a href="https://doi.org/10.1109/ICEE59167.2023.10334699">10.1109/ICEE59167.2023.10334699</a></td>
+</tr>
+<tr>
+<td align="left">Generating a General Culturing Microorganism Pattern Using a Delta Robot</td>
+<td align="center"><a href="https://doi.org/10.1109/ICRoM60803.2023.10412424">10.1109/ICRoM60803.2023.10412424</a></td>
+</tr>
+<tr>
+<td align="left">Experimental Study on Automated Pipette Filling Using Delta Robot</td>
+<td align="center"><a href="https://doi.org/10.1016/j.slast.2026.100495">10.1016/j.slast.2026.100495</a></td>
+</tr>
+<tr>
+<td align="left">Experimental Study on Autonomous Food Packaging with the Delta Robot</td>
+<td align="center"><a href="https://doi.org/10.1109/ICEE63041.2024.10667740">10.1109/ICEE63041.2024.10667740</a></td>
+</tr>
+</tbody>
+</table>
 
 </br>
 
@@ -21,24 +44,10 @@ https://github.com/user-attachments/assets/4cae6e12-086c-4b58-9fd9-a56ed97c3d32
 
 <img src="https://github.com/Arvin-Mohammadi/Delta-Robot-Trajectory-Planning-V3/assets/69509720/5d0b34e0-8cbd-4d3d-9884-382a565008ef" align="right" width="320" alt="Delta robot trajectory planning overview">
 
-Delta robots' parallel kinematic structure and high operation speed makes them ideal for high-speed high-precision tasks such as pick-and-place operations, circuit assembly, 3D printing, packaging, and such. This repository is dedicated to studying some of the basic trajectory generation methods for the Delta robot in order to minimize positional error in high-speed tasks. 
+<p align="justify">Delta robots' parallel kinematic structure and high operation speed makes them ideal for high-speed high-precision tasks such as pick-and-place operations, circuit assembly, 3D printing, packaging, and such. This repository is dedicated to studying some of the basic trajectory generation methods for the Delta robot in order to minimize positional error in high-speed tasks. The figure below illustrates the four main stages to a robotic operation:</p>
 
-Delta robot has basically two advantages at the cost of two things (I'm talking about the important ones). 
-
-Advantages: 
-1. High Speed
-2. High Precision
-
-Disadvantages:
-1. Small Workspace
-2. Small Workload
-
-
-<ins>Trajectory Planning</ins>
-
-Take a look at the figure below. There are four main stages to any sort of robotic operation:
-1. **Task Planning:** Figuring out what the robot is going to be doing [in order]
-2. **Path Planning:** What points in 3D space the robot is going through [in order]
+1. **Task Planning:** Figuring out what the robot is going to be doing
+2. **Path Planning:** What points in 3D or 2D space the robot is going through
 3. **Trajectory Planning:** Position of the robot as a function of time
 4. **Control**: Giving the trajectory as a reference to the robot's controller
 
