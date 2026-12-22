@@ -6,21 +6,6 @@
   </a>
 </p>
 
-<img align="right" src="https://github.com/Arvin-Mohammadi/Delta-Robot-Trajectory-Planning-V3/assets/69509720/5d0b34e0-8cbd-4d3d-9884-382a565008ef" width=25%>
-
-Overview: 
-- [Introduction](#section-introduction)
-- [Delta Robot Kinematics](#section-deltarobot_kinematics)
-- [Theoretical Study - Point-to-Point Trajectory Generation](#section-point2point_trajectory_generation)
-- [Theoretical Study - Multi-Point Trajectory Generation](#section-multipoint_trajectory_generation)
-- [Experimental Study - Adept Cycle Trajectory Generation](#section-adeptcycle) 
-- [References](#section-references)
-- [Ending Note](#section-endnote)
-</br>
-</br>
-</br>
-</br>
-
 https://github.com/user-attachments/assets/4cae6e12-086c-4b58-9fd9-a56ed97c3d32
 
 
@@ -45,6 +30,21 @@ https://github.com/user-attachments/assets/4cae6e12-086c-4b58-9fd9-a56ed97c3d32
 
 
 
+
+Overview: 
+- [Introduction](#section-introduction)
+- [Delta Robot Kinematics](#section-deltarobot_kinematics)
+- [Theoretical Study - Point-to-Point Trajectory Generation](#section-point2point_trajectory_generation)
+- [Theoretical Study - Multi-Point Trajectory Generation](#section-multipoint_trajectory_generation)
+- [Experimental Study - Adept Cycle Trajectory Generation](#section-adeptcycle) 
+- [References](#section-references)
+- [Ending Note](#section-endnote)
+</br>
+</br>
+</br>
+</br>
+
+<img align="right" src="https://github.com/Arvin-Mohammadi/Delta-Robot-Trajectory-Planning-V3/assets/69509720/5d0b34e0-8cbd-4d3d-9884-382a565008ef" width=25%>
 
 
 <a name="section-introduction"></a>
