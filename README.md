@@ -39,12 +39,13 @@ https://github.com/user-attachments/assets/4cae6e12-086c-4b58-9fd9-a56ed97c3d32
 
 </br>
 
-<a name="section-introduction"></a>
 # Introduction
 
 <img align="right" src="https://github.com/user-attachments/assets/dd0cda1e-495e-4c84-869c-bfa2a1832ad4" style="width: 50%;">
 
-<p align="justify">Delta robots' parallel kinematic structure and high operation speed makes them ideal for high-speed high-precision tasks such as pick-and-place operations, circuit assembly, 3D printing, packaging, and such. This repository is dedicated to studying some of the basic trajectory generation methods for the Delta robot in order to minimize positional error in high-speed tasks. The figure below illustrates the four main stages to a robotic operation:</p>
+<p align="justify">
+	Delta robots' parallel kinematic structure and high operation speed makes them ideal for high-speed high-precision tasks such as pick-and-place operations, circuit assembly, 3D printing, packaging, and such. This repository is dedicated to studying some of the basic trajectory generation methods for the Delta robot in order to minimize positional error in high-speed tasks. The figure below illustrates the four main stages to a robotic operation:
+</p>
 
 1. **Task Planning:** Figuring out what the robot is going to be doing
 2. **Path Planning:** What points in 3D or 2D space the robot is going through
@@ -70,35 +71,11 @@ This repository focuses on the trajectory planning stage, assuming a set of pre-
 
 
 
-<a name="section-deltarobot_kinematics"></a>
 # Delta Robot Kinematics
 
-<ins>What are Forward and Inverse Kinematics</ins>
+<img align="right" src="https://github.com/Arvin-Mohammadi/Delta-Robot-Trajectory-Planning-V3/assets/69509720/b34332cf-6016-42b2-83ac-fc2824447b97" style="width: 50%;">
 
-Look at the figure below. Let's say our robot has actuated joints of $\[\theta_1, \theta_2, \theta_3\]$ and the position of the end-effector is $\[x, y, z\]$:
-	
-- **Forward Kinematics:** Given the actuated joint parameters to calculate the position of end-effector
-- **Inverse Kinematics:** Given the position of the end-effector to calculate the actuated joint parameters
-
-<details>
-<summary><ins>What is the Jacobian of a Robot</ins></summary>
-This basically has the same logic as the FK and IK but this time instead of converting between positions and angles, the conversion occurs between velocity of the end-effector and the velocity of the joint parameters.
-</details>
-</br>
-
-## Theoretical Solution of Forward and Inverse Kinematics in Delta Robot
-
-</br>
-<div align="center">
- 	<img src="https://github.com/Arvin-Mohammadi/Delta-Robot-Trajectory-Planning-V3/assets/69509720/b34332cf-6016-42b2-83ac-fc2824447b97" style="width: 50%;">
-	</br>
-	Note: The solution is from the reference #1
-</div>
-</br>
-
-<ins>Given Data & Assumptions</ins>
-
-The Delta robot consists of three main chains. Each chain starts from the base platform($O_0$), connects to the upper arm via the pin joint ($A_i$), connects to the lower arm via the universal joint ($B_i$), and finally connects to the end-effector via the universal joint ($C_i$). This results in a movement behaviour, where the end-effector moves parallel to the base platform and can move along three translational axes of ($x, y, z$) in 3D space. 
+Assuming a robot has actuated joints of $\[\theta_i\]$ with the position of the end-effector being at $\[x_i\]$, Forward Kinematics is defined as the position of the end-effector given the joint parameters. Inverse Kinematics is defined as the joint parameters calculated based on the position of the end-effector. The Delta robot consists of three main chains. Each chain starts from the base platform($O_0$), connects to the upper arm via the pin joint ($A_i$), connects to the lower arm via the universal joint ($B_i$), and finally connects to the end-effector via the universal joint ($C_i$). This results in a movement behaviour, where the end-effector moves parallel to the base platform and can move along three translational axes of ($x, y, z$) in 3D space. 
 
 $$
 \begin{cases} 
@@ -109,9 +86,7 @@ $$
 \end{cases}
 $$
 
-The angles between $x_0$ and $\overline{O_0A_i}$ are indiacted by $\gamma_i$. The angles between $x_p$ and $\overline{O_PC_i}$ are indicated by $\beta_i$. The angles between the actuated links and the horizon are indicated by $\theta_i$, where $i=1, 2, 3$
-
-We have the following assumptions:
+The angles between $x_0$ and $\overline{O_0A_i}$ are indiacted by $\gamma_i$. The angles between $x_p$ and $\overline{O_PC_i}$ are indicated by $\beta_i$. The angles between the actuated links and the horizon are indicated by $\theta_i$, where $i=1, 2, 3$. We have the following assumptions:
 
 $$
 \begin{cases}
@@ -128,15 +103,13 @@ $$
 \gamma_1 = \frac{1}{2}\gamma_2 = \frac{1}{3}\gamma_3 = \beta_1 = \frac{1}{2}\beta_2 = \frac{1}{3}\beta_3 = 120\degree
 $$
 
-<ins>Calculating Relative Positions</ins> 
-
-- The position of $A_i$ in relation to the $\{O_0\}$-frame:
+The next step is to calculate relative positions. The position of $A_i$ in relation to the $\{O_0\}$-frame:
 
 $$
     \overline{O_0A_i} = [R\cos\gamma_i \quad R\sin\gamma_i \quad 0]^T
 $$
 
-- The position of $B_i$ in relation to the $\{O_0\}$-frame:
+The position of $B_i$ in relation to the $\{O_0\}$-frame:
 
 $$
     \overline{O_0B_i} = 
@@ -147,13 +120,13 @@ $$
     \end{bmatrix}
 $$
 
-- The position of $C_i$ in relation to the $\{O_0\}$-frame:
+The position of $C_i$ in relation to the $\{O_0\}$-frame:
 
 $$
     \overline{O_PC_i} = [r\cos\gamma_i \quad r\sin\gamma_i \quad 0]^T
 $$
 
--  The position of $C_i$ in relation to the $\{O_0\}$-frame, given that the position of end-effector center is equal to $[X_P \quad Y_P \quad Z_P]^T$:
+The position of $C_i$ in relation to the $\{O_0\}$-frame, given that the position of end-effector center is equal to $[X_P \quad Y_P \quad Z_P]^T$:
 
 $$
     \overline{O_0C_i} = 
@@ -164,12 +137,13 @@ $$
     \end{bmatrix}
 $$
 
-- Given the mentioned equations we can say that we have the following constraint:
+Given the mentioned equations we can say that we have the following constraint:
 
 $$
     l = |\overline{O_0B_i} - \overline{O_0C_i}|
 $$
-- Re-writing the previous equation we have: 
+
+Re-writing the previous equation we have: 
 
 $$ 
     \overline{O_0B_i - O_0C_i} = 
@@ -180,21 +154,7 @@ $$
     \end{bmatrix}
 $$
 
-<ins>Solution of Foward and Inverse Kinematics</ins>
-
-1. For FK we numerically solve the above constraint equation for $(X_P, Y_P, Z_P)$ given $\theta_i$
-
-2. For IK we assume a variable change of $t_i = \tan(\theta_i/2)$, which gives us $\sin(\theta_i) = \frac{2t}{t^2+1}$ and $\cos(\theta_i) = \frac{1 - t^2}{t^2+1}$. Applying this, we solve the constraint equation for $t_i$, which in turn, gives us $\theta_i$.
-
-
-
-
-<a name="section-point2point_trajectory_generation"></a>
-## Experimental Solution of Forward and Inverse Kinematics in Delta Robot
-
-If you need a plug and place code that **JUST WORKS** i suggest the following code: [LINK](https://github.com/Arvin-Mohammadi/Delta-Robot-Trajectory-Planning-V3/blob/main/References/Inverse%20Kinematics%20(Delta%20Robot).pdf) - Reference #2
-
-The same code as in the reference is implemented in the file ```DeltaKinematics.py``` ([LINK](https://github.com/Arvin-Mohammadi/Delta-Robot-Trajectory-Planning-V3/blob/main/Code/DeltaKinematics.py))
+For Forward Kinematics we numerically solve the above constraint equation for $(X_P, Y_P, Z_P)$ given $\theta_i$. For Inverse Kinematics we assume a variable change of $t_i = \tan(\theta_i/2)$, which gives us $\sin(\theta_i) = \frac{2t}{t^2+1}$ and $\cos(\theta_i) = \frac{1 - t^2}{t^2+1}$. Applying this, we solve the constraint equation for $t_i$, which in turn, gives us $\theta_i$. The code is implemented based on [mzavatsky's tutorial](https://github.com/Arvin-Mohammadi/Delta-Robot-Trajectory-Planning-V3/blob/main/References/Inverse%20Kinematics%20(Delta%20Robot).pdf) and the final implementation is saved in the [```DeltaKinematics.py```](https://github.com/Arvin-Mohammadi/Delta-Robot-Trajectory-Planning-V3/blob/main/Code/DeltaKinematics.py) Python script. 
 
 
 
