@@ -42,6 +42,8 @@ https://github.com/user-attachments/assets/4cae6e12-086c-4b58-9fd9-a56ed97c3d32
 <a name="section-introduction"></a>
 # Introduction
 
+<img align="right" src="https://github.com/user-attachments/assets/dd0cda1e-495e-4c84-869c-bfa2a1832ad4" style="width: 50%;">
+
 <p align="justify">Delta robots' parallel kinematic structure and high operation speed makes them ideal for high-speed high-precision tasks such as pick-and-place operations, circuit assembly, 3D printing, packaging, and such. This repository is dedicated to studying some of the basic trajectory generation methods for the Delta robot in order to minimize positional error in high-speed tasks. The figure below illustrates the four main stages to a robotic operation:</p>
 
 1. **Task Planning:** Figuring out what the robot is going to be doing
@@ -52,17 +54,6 @@ https://github.com/user-attachments/assets/4cae6e12-086c-4b58-9fd9-a56ed97c3d32
 This repository focuses on the trajectory planning stage, assuming a set of pre-determined points in 3D space, and generating a trajectory based on different classic methods. Finally the generated trajectories are tested in a real-world setup in order to showcase the systematic difference in positional accuracy.  
 
 </br>
-<div align="center">
- 	<img src="https://github.com/user-attachments/assets/dd0cda1e-495e-4c84-869c-bfa2a1832ad4" style="width: 50%;">
-	</br>
-	Simple robotics tasks are carried out as the depicted model.
-</div>
-</br>
-
-
-
-
-
 
 
 
