@@ -1,57 +1,22 @@
-# Trajectory Planning Experimental Comparison Study
+# Delta Robot Motion Planning Method Comparison
 
-<p align="center">
-  <a href="https://doi.org/10.48550/arXiv.2612.33169">
-    <img src="https://zenodo.org/badge/DOI/10.48550/arXiv.2612.33169.svg" alt="DOI">
-  </a>
-</p>
+> Experimental Study of Trajectory Planning for Positional Accuracy in Delta Parallel Robot
+> <p align="center">
+>   <a href="https://doi.org/10.48550/arXiv.2612.33169">
+>     <img src="https://img.shields.io/badge/DOI-10.48550%2FarXiv.2612.33169-1f6feb?style=for-the-badge&logo=arxiv&logoColor=white" alt="DOI" height="44">
+>   </a>
+> </p>
 
 https://github.com/user-attachments/assets/4cae6e12-086c-4b58-9fd9-a56ed97c3d32
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Overview: 
-- [Introduction](#section-introduction)
-- [Delta Robot Kinematics](#section-deltarobot_kinematics)
-- [Theoretical Study - Point-to-Point Trajectory Generation](#section-point2point_trajectory_generation)
-- [Theoretical Study - Multi-Point Trajectory Generation](#section-multipoint_trajectory_generation)
-- [Experimental Study - Adept Cycle Trajectory Generation](#section-adeptcycle) 
-- [References](#section-references)
-- [Ending Note](#section-endnote)
 </br>
-</br>
-</br>
-</br>
-
-<img align="right" src="https://github.com/Arvin-Mohammadi/Delta-Robot-Trajectory-Planning-V3/assets/69509720/5d0b34e0-8cbd-4d3d-9884-382a565008ef">
-
 
 <a name="section-introduction"></a>
 # Introduction
 
-<details>
-<summary><ins>What is a Delta Robot and Why is it Important</ins></summary>
+<img src="https://github.com/Arvin-Mohammadi/Delta-Robot-Trajectory-Planning-V3/assets/69509720/5d0b34e0-8cbd-4d3d-9884-382a565008ef" align="right" width="320" alt="Delta robot trajectory planning overview">
+
+### What is a Delta Robot and Why is it Important
 
 People who search for this repository already know what the delta robot is and know why it's important. Delta robot parallel kinematic structure and high-speed capabilities make them ideal for precise and speedy tasks, particularly in pick-and-place operations. This repository studies trajectory planning methods for Delta robots, focusing on smooth motion for the end-effector while minimizing deviations.
 
@@ -61,11 +26,8 @@ The applications of Delta robots are virtually endless but mainly they come down
 - Automated Pipetting Operation: [LINK](https://ieeexplore.ieee.org/abstract/document/10412424)
 - Food Packaging - Not Published Yet
 - Automated Pipetting Operation: Not Published Yet
-</details>
 
-
-<details>
-<summary><ins>Pros and Cons of Delta Robot</ins></summary>
+### Pros and Cons of Delta Robot
 	
 Delta robot has basically two advantages at the cost of two things (I'm talking about the important ones). 
 
@@ -76,7 +38,7 @@ Advantages:
 Disadvantages:
 1. Small Workspace
 2. Small Workload
-</details>
+
 
 <ins>Trajectory Planning</ins>
 
