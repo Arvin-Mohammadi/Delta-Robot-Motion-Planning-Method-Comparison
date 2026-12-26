@@ -39,8 +39,6 @@ https://github.com/user-attachments/assets/4cae6e12-086c-4b58-9fd9-a56ed97c3d32
 
 </br>
 
-# Introduction
-
 <img align="right" src="https://github.com/user-attachments/assets/dd0cda1e-495e-4c84-869c-bfa2a1832ad4" style="width: 50%;">
 
 <p align="justify">
